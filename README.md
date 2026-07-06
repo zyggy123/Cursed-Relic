@@ -1,7 +1,7 @@
 # Cursed Relic (Eluna Lua Module)
 
 A highly interactive and dynamic "Cursed Item" module for World of Warcraft emulators (3.3.5a) powered by the Eluna Lua Engine. This script introduces a cursed relic that haunts your server, forcing players to deal with severe debuffs and dynamically passing from player to player.
-
+ <p align="center"> <img src="https://github.com/zyggy123/Cursed-Relic/blob/main/Screenshots/The%20Cursed%20Relic.png" width="200" /> </p>
 ## 🔮 Features
 
 - **Unescapable Curse**: The item cannot be deleted, traded, mailed, or auctioned. If a player attempts to drag the item out of their bags to delete it, the server instantly detects the missing item and forces it back into their inventory with a spooky warning.
